@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1050" viewBox="0 0 1200 1050">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L10,3 L0,6 Z"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="600" y="35" text-anchor="middle" font-family="Arial" font-size="28" font-weight="bold">Laravel Request Lifecycle — Student Registration</text>
+
+<rect x="110" y="70" width="980" height="100" rx="14" fill="#f7f7f7" stroke="#333" stroke-width="3"/>
+<text x="140" y="108" font-family="Arial" font-size="21" font-weight="bold">Browser</text>
+<text x="140" y="140" font-family="Arial" font-size="17">Student submits the registration form</text>
+<line x1="600" y1="170" x2="600" y2="205" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="110" y="205" width="980" height="100" rx="14" fill="#f7f7f7" stroke="#333" stroke-width="3"/>
+<text x="140" y="243" font-family="Arial" font-size="21" font-weight="bold">Route — web.php</text>
+<text x="140" y="275" font-family="Arial" font-size="17">Maps the POST request to StudentController@store</text>
+<line x1="600" y1="305" x2="600" y2="340" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="110" y="340" width="980" height="100" rx="14" fill="#f7f7f7" stroke="#333" stroke-width="3"/>
+<text x="140" y="378" font-family="Arial" font-size="21" font-weight="bold">Controller — store()</text>
+<text x="140" y="410" font-family="Arial" font-size="17">Receives the request and coordinates processing</text>
+<line x1="600" y1="440" x2="600" y2="475" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="110" y="475" width="980" height="100" rx="14" fill="#f7f7f7" stroke="#333" stroke-width="3"/>
+<text x="140" y="513" font-family="Arial" font-size="21" font-weight="bold">Validation — $request-&gt;validate()</text>
+<text x="140" y="545" font-family="Arial" font-size="17">Checks required, unique, email, numeric, image, and size rules</text>
+<line x1="600" y1="575" x2="600" y2="610" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="110" y="610" width="980" height="100" rx="14" fill="#f7f7f7" stroke="#333" stroke-width="3"/>
+<text x="140" y="648" font-family="Arial" font-size="21" font-weight="bold">Model — Student::create()</text>
+<text x="140" y="680" font-family="Arial" font-size="17">Creates the validated student record</text>
+<line x1="600" y1="710" x2="600" y2="745" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="110" y="745" width="980" height="100" rx="14" fill="#f7f7f7" stroke="#333" stroke-width="3"/>
+<text x="140" y="783" font-family="Arial" font-size="21" font-weight="bold">Database — MySQL students</text>
+<text x="140" y="815" font-family="Arial" font-size="17">Stores the student data and uploaded image path</text>
+<line x1="600" y1="845" x2="600" y2="880" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="110" y="880" width="980" height="100" rx="14" fill="#f7f7f7" stroke="#333" stroke-width="3"/>
+<text x="140" y="918" font-family="Arial" font-size="21" font-weight="bold">Response</text>
+<text x="140" y="950" font-family="Arial" font-size="17">Redirects to the profile page with a flash success message</text>
+<text x="600" y="1030" text-anchor="middle" font-family="Arial" font-size="15" fill="#555">Request path required by the Week 4 documentation instructions.</text></svg>

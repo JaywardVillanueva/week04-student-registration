@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1500" viewBox="0 0 1100 1500">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L10,3 L0,6 Z"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="550" y="30" text-anchor="middle" font-family="Arial" font-size="26" font-weight="bold">Student Registration Flowchart</text>
+
+<line x1="550" y1="130" x2="550" y2="170" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="550" y1="250" x2="550" y2="290" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="550" y1="370" x2="550" y2="410" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="550" y1="490" x2="550" y2="540" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="725" y1="600" x2="760" y2="760" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="742.5" y="672.0" font-family="Arial" font-size="20" font-weight="bold">Yes</text>
+<line x1="375" y1="600" x2="380" y2="760" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="377.5" y="672.0" font-family="Arial" font-size="20" font-weight="bold">No</text>
+<line x1="760" y1="840" x2="760" y2="880" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="760" y1="960" x2="760" y2="1000" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="760" y1="1080" x2="550" y2="1180" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="230" y1="840" x2="230" y2="1120" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="230" y1="1120" x2="400" y2="1120" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="400" y1="1120" x2="400" y2="1180" stroke="#333" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="400" y="50" width="300" height="80" rx="40" fill="#e8f5e9" stroke="#333" stroke-width="3"/>
+<text x="550.0" y="98.0" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold">User Opens Registration Page</text>
+<rect x="400" y="170" width="300" height="80" rx="12" fill="#f7f7f7" stroke="#333" stroke-width="3"/>
+<text x="550.0" y="218.0" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold">Fill Out Form</text>
+<rect x="400" y="290" width="300" height="80" rx="12" fill="#f7f7f7" stroke="#333" stroke-width="3"/>
+<text x="550.0" y="338.0" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold">Submit Registration</text>
+<rect x="400" y="410" width="300" height="80" rx="12" fill="#f7f7f7" stroke="#333" stroke-width="3"/>
+<text x="550.0" y="458.0" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold">Laravel Validation</text>
+<polygon points="550.0,540 725,600.0 550.0,660 375,600.0" fill="#f4f4f4" stroke="#333" stroke-width="3"/>
+<text x="550.0" y="608.0" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold">Valid Data?</text>
+<rect x="610" y="760" width="300" height="80" rx="12" fill="#f7f7f7" stroke="#333" stroke-width="3"/>
+<text x="760.0" y="808.0" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold">Save to Database</text>
+<rect x="610" y="880" width="300" height="80" rx="12" fill="#f7f7f7" stroke="#333" stroke-width="3"/>
+<text x="760.0" y="928.0" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold">Upload Profile</text>
+<rect x="610" y="1000" width="300" height="80" rx="12" fill="#f7f7f7" stroke="#333" stroke-width="3"/>
+<text x="760.0" y="1048.0" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold">Success Message</text>
+<rect x="400" y="1180" width="300" height="80" rx="40" fill="#e8f5e9" stroke="#333" stroke-width="3"/>
+<text x="550.0" y="1228.0" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold">Student Profile Page</text>
+<rect x="80" y="760" width="300" height="80" rx="12" fill="#f7f7f7" stroke="#333" stroke-width="3"/>
+<text x="230.0" y="808.0" text-anchor="middle" font-family="Arial" font-size="20" font-weight="bold">Display Errors</text>
+<text x="550" y="1430" text-anchor="middle" font-family="Arial" font-size="16" fill="#555">Based on the Week 4 Mini Project 03 required registration flow.</text></svg>
